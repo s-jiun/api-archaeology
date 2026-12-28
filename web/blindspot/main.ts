@@ -1,11 +1,11 @@
 /// <reference types="vite/client" />
 import "./blindspot.css";
-import { compareRelease } from "../src/blindspot.ts";
-import type { ReleaseReport, CheckStatus } from "../src/blindspot.ts";
-import { parseReleaseSamples } from "../src/samples.ts";
-import type { Sample } from "../src/samples.ts";
-import baselineDemo from "../samples/release-baseline.json" with { type: "json" };
-import candidateDemo from "../samples/release-candidate.json" with { type: "json" };
+import { compareRelease } from "../../src/blindspot.ts";
+import type { ReleaseReport, CheckStatus } from "../../src/blindspot.ts";
+import { parseReleaseSamples } from "../../src/samples.ts";
+import type { Sample } from "../../src/samples.ts";
+import baselineDemo from "../../samples/release-baseline.json" with { type: "json" };
+import candidateDemo from "../../samples/release-candidate.json" with { type: "json" };
 
 const element = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const labels: Record<CheckStatus, string> = {passed:"Passed", changed:"Changed", untested:"Untested", insufficient:"Insufficient"};
