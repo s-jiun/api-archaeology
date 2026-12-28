@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>API Archaeology · BlindSpot</title></head>
+<body>
+<main>
+  <header><span class="eyebrow">API ARCHAEOLOGY / RELEASE REVIEW</span><h1>BlindSpot</h1><p>Find the client environments your release tests missed.</p><p class="muted">Compare observed API response fields by endpoint, country and app version. Files stay in your browser.</p></header>
+  <section class="panel" aria-labelledby="inputs"><h2 id="inputs">1. Compare samples</h2>
+    <form id="upload"><div class="files"><label>Baseline JSON / JSONL <input id="baseline" type="file" accept=".json,.jsonl,.ndjson,application/json" required></label><label>Candidate JSON / JSONL <input id="candidate" type="file" accept=".json,.jsonl,.ndjson,application/json" required></label></div><button type="submit">Analyze files</button> <button type="button" id="demo" class="secondary">Load synthetic demo</button></form>
+    <p id="source" class="muted" aria-live="polite"></p><p id="error" role="alert" class="error" hidden></p>
+  </section>
+  <section class="panel" aria-labelledby="results-title" id="results" hidden><h2 id="results-title">2. Observed release checks</h2><p id="summary" class="muted"></p><div class="metrics" id="metrics"></div>
+    <p class="note">“Passed” means this field-presence check matched enough candidate observations. It is not a guarantee of client compatibility. A missing parent is unobservable; null is present.</p>
+    <label class="filter"><input type="checkbox" id="passed"> Show passed checks</label>
+    <div class="table-wrap"><table><thead><tr><th>Endpoint / cohort</th><th>Field</th><th>Expected</th><th>Baseline present</th><th>Candidate present</th><th>Status</th><th>Evidence</th></tr></thead><tbody id="checks"></tbody></table></div>
+    <div id="unverified"></div>
+  </section>
+  <section class="panel" id="retests" hidden aria-labelledby="retest-title"><h2 id="retest-title">3. Next tests to review</h2><p class="muted">Prioritized by observed changes, then missing evidence. These are reference observations, not executable requests.</p><ol id="probes"></ol></section>
+  <details class="panel" id="evidence" hidden><summary>Evidence inspector</summary><p id="evidence-title"></p><pre id="evidence-body"></pre></details>
+  <footer>Local analysis · No live API calls · Synthetic demo only</footer>
+</main>
+<script type="module" src="/web/main.ts"></script>
+</body>
+</html>
