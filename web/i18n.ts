@@ -139,7 +139,7 @@ export const DASHBOARD_TEXT = { en: {
   "privacyDescription": "All analysis runs locally in your browser.",
   "heroTitle": "Understand your API.",
   "heroSubtitle": "Beyond the documentation.",
-  "heroDescription": "Discover country and version-specific rules in response samples and compare them with OpenAPI documentation.",
+  "heroDescription": TEXT.en.tagline,
   "uploadHeading": "Choose your analysis data",
   "uploadDescription": "Discover hidden API contract patterns from local files.",
   "samplesHeading": "Upload response samples",
@@ -163,7 +163,7 @@ export const DASHBOARD_TEXT = { en: {
   "privacyDescription": "모든 분석은 브라우저 안에서만 실행됩니다.",
   "heroTitle": "API를 이해하세요.",
   "heroSubtitle": "문서 그 이상으로.",
-  "heroDescription": "응답 샘플에서 국가·버전별 규칙을 발견하고 OpenAPI 문서와 비교하세요.",
+  "heroDescription": TEXT.ko.tagline,
   "uploadHeading": "분석할 데이터를 선택하세요",
   "uploadDescription": "로컬 파일에서 API 계약의 숨겨진 패턴을 찾아냅니다.",
   "samplesHeading": "응답 샘플 업로드",
@@ -185,9 +185,10 @@ export const DASHBOARD_TEXT = { en: {
 
 // Compatibility helpers for the BlindSpot dashboard UI.
 export type Language = "en" | "ko";
-const key = "api-archaeology-language";
+/** Both pages read and write this key, so a choice on one applies to the other. */
+export const LANGUAGE_KEY = "api-archaeology-language";
 export let language: Language = "en";
-try { if (localStorage.getItem(key) === "ko") language = "ko"; } catch { /* storage unavailable */ }
+try { if (localStorage.getItem(LANGUAGE_KEY) === "ko") language = "ko"; } catch { /* storage unavailable */ }
 export const t = (en: string, ko: string) => language === "ko" ? ko : en;
 const dictionary: Record<string,string> = {
   "All analysis runs locally in your browser.": "모든 분석은 브라우저 안에서만 실행됩니다.",
@@ -272,5 +273,5 @@ export function initLanguage(onChange: () => void) {
  const nodes: {node: Text; original: string}[] = [];
  while(walker.nextNode()) { const node = walker.currentNode as Text; if(node.parentElement?.closest("script,style,select,pre")) continue; if(node.data.trim()) nodes.push({node,original:node.data}); }
  const apply = () => { document.documentElement.lang = language; select.value = language; for(const {node,original} of nodes) { const trimmed = original.trim(); const translated = dictionary[trimmed] ?? Object.entries(dictionary).find(([en]) => trimmed === "↗   "+en || trimmed === "↻   "+en || trimmed === en+" ↗" || trimmed === en+" ↘" || trimmed === "● "+en || trimmed === "◈ "+en || trimmed === "⌘ "+en || trimmed === "○ "+en)?.[1]; node.data = language === "ko" && translated ? original.replace(trimmed,translated) : original; } };
- apply(); select.addEventListener("change", () => { language = select.value === "ko" ? "ko" : "en"; try { localStorage.setItem(key,language); } catch { /* storage unavailable */ } apply(); onChange(); });
+ apply(); select.addEventListener("change", () => { language = select.value === "ko" ? "ko" : "en"; try { localStorage.setItem(LANGUAGE_KEY,language); } catch { /* storage unavailable */ } apply(); onChange(); });
 }

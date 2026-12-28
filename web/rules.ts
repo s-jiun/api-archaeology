@@ -6,7 +6,7 @@ import type { FieldReport, Finding, Probe, Report, Sample, Spec } from "../src/i
 import demoSamples from "../samples/before.json?raw";
 import demoSpec from "../samples/openapi.yaml?raw";
 import demoAnswer from "../samples/one-more-request.json?raw";
-import { TEXT, DASHBOARD_TEXT } from "./i18n.ts";
+import { TEXT, DASHBOARD_TEXT, LANGUAGE_KEY } from "./i18n.ts";
 import type { Lang, PlainKey } from "./i18n.ts";
 
 const $ = (id: string) => document.getElementById(id)!;
@@ -306,8 +306,7 @@ $("lang").addEventListener("change", () => {
   t = TEXT[lang];
   change = null;
   try {
-    localStorage.setItem("lang", lang);
-    localStorage.setItem("api-archaeology-language",lang);
+    localStorage.setItem(LANGUAGE_KEY, lang);
   } catch { /* storage is off: the choice lasts until reload */ }
   render();
 });
@@ -334,7 +333,8 @@ onFile("samples-file", (text, name) => load(parseSamples(text), demo ? null : sp
 onFile("spec-file", (text, name) => load(samples, parseSpec(text), { spec: name }));
 
 try {
-  if (localStorage.getItem("lang") === "ko" || localStorage.getItem("api-archaeology-language") === "ko") {
+  // "lang" is the key earlier versions used.
+  if ((localStorage.getItem(LANGUAGE_KEY) ?? localStorage.getItem("lang")) === "ko") {
     lang = "ko";
     t = TEXT.ko;
   }
