@@ -1,8 +1,29 @@
 {
   "compilerOptions": {
-    "target": "ES2022", "module": "NodeNext", "moduleResolution": "NodeNext",
-    "strict": true, "noUncheckedIndexedAccess": false, "noEmit": true,
-    "allowImportingTsExtensions": true, "erasableSyntaxOnly": true, "lib": ["ES2023", "DOM"], "types": []
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noUncheckedIndexedAccess": false,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "lib": [
+      "ES2023",
+      "DOM"
+    ],
+    "types": [],
+    "resolveJsonModule": true
   },
-  "include": ["src/samples.ts", "src/infer.ts", "src/describe.ts", "src/shop.ts", "src/openapi.ts", "src/index.ts"]
+  "include": [
+    "src/samples.ts",
+    "src/infer.ts",
+    "src/describe.ts",
+    "src/shop.ts",
+    "src/openapi.ts",
+    "src/index.ts",
+    "src/blindspot.ts",
+    "web/rules.ts",
+    "web/blindspot/main.ts"
+  ]
 }
