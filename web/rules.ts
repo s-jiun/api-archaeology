@@ -6,7 +6,7 @@ import type { FieldReport, Finding, Probe, Report, Sample, Spec } from "../src/i
 import demoSamples from "../samples/before.json?raw";
 import demoSpec from "../samples/openapi.yaml?raw";
 import demoAnswer from "../samples/one-more-request.json?raw";
-import { TEXT } from "./i18n.ts";
+import { TEXT, DASHBOARD_TEXT } from "./i18n.ts";
 import type { Lang, PlainKey } from "./i18n.ts";
 
 const $ = (id: string) => document.getElementById(id)!;
@@ -176,8 +176,12 @@ function renderFindings() {
 function render() {
   document.documentElement.lang = lang;
   document.querySelectorAll<HTMLElement>("[data-t]").forEach((el) => (el.textContent = t[el.dataset.t as PlainKey]));
-  $("lang").textContent = lang === "en" ? "한국어" : "English";
-  $("lang").lang = lang === "en" ? "ko" : "en";
+  const languageSelect = $("lang") as HTMLSelectElement;
+  languageSelect.value = lang;
+  document.querySelectorAll<HTMLElement>("[data-ui]").forEach((el) => {
+    const key = el.dataset.ui as keyof typeof DASHBOARD_TEXT.en;
+    if (key in DASHBOARD_TEXT.en) el.textContent = DASHBOARD_TEXT[lang][key];
+  });
   $("error").hidden = error === null;
   $("error").textContent = error ? t.errorPrefix + error.message : "";
   $("source").textContent =
@@ -297,12 +301,13 @@ $("findings").addEventListener("click", async (e) => {
   setTimeout(() => (button.textContent = t.copy), 2000);
 });
 
-$("lang").addEventListener("click", () => {
-  lang = lang === "en" ? "ko" : "en";
+$("lang").addEventListener("change", () => {
+  lang = ($("lang") as HTMLSelectElement).value === "ko" ? "ko" : "en";
   t = TEXT[lang];
   change = null;
   try {
     localStorage.setItem("lang", lang);
+    localStorage.setItem("api-archaeology-language",lang);
   } catch { /* storage is off: the choice lasts until reload */ }
   render();
 });
@@ -329,7 +334,7 @@ onFile("samples-file", (text, name) => load(parseSamples(text), demo ? null : sp
 onFile("spec-file", (text, name) => load(samples, parseSpec(text), { spec: name }));
 
 try {
-  if (localStorage.getItem("lang") === "ko") {
+  if (localStorage.getItem("lang") === "ko" || localStorage.getItem("api-archaeology-language") === "ko") {
     lang = "ko";
     t = TEXT.ko;
   }
