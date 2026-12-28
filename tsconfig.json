@@ -10,7 +10,8 @@
     "erasableSyntaxOnly": true,
     "lib": [
       "ES2023",
-      "DOM"
+      "DOM",
+      "DOM.Iterable"
     ],
     "types": [],
     "resolveJsonModule": true
