@@ -290,8 +290,8 @@ export function initLanguage(onChange: () => void) {
     const trimmed = original.trim();
     const exact = dictionary[trimmed];
     if (exact) return original.replace(trimmed,exact);
-    const prefixed = /^(?:[↗↻●◈⌘○]\\s*)+/.exec(trimmed)?.[0] ?? "";
-    const suffix = /\\s*[↗↘]$/.exec(trimmed)?.[0] ?? "";
+    const prefixed = /^(?:[↗↻●◈⌘○]\s*)+/.exec(trimmed)?.[0] ?? "";
+    const suffix = /\s*[↗↘]$/.exec(trimmed)?.[0] ?? "";
     const core = trimmed.slice(prefixed.length,trimmed.length-suffix.length).trim();
     return dictionary[core] ? original.replace(core,dictionary[core]) : original;
   };
