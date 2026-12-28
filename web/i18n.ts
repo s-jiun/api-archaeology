@@ -182,3 +182,95 @@ export const DASHBOARD_TEXT = { en: {
   "findingsHeading": "문서와 실제 API의 차이",
   "findingsDescription": "OpenAPI 명세와 분석 결과를 대조합니다."
 } } as const;
+
+// Compatibility helpers for the BlindSpot dashboard UI.
+export type Language = "en" | "ko";
+const key = "api-archaeology-language";
+export let language: Language = "en";
+try { if (localStorage.getItem(key) === "ko") language = "ko"; } catch { /* storage unavailable */ }
+export const t = (en: string, ko: string) => language === "ko" ? ko : en;
+const dictionary: Record<string,string> = {
+  "All analysis runs locally in your browser.": "모든 분석은 브라우저 안에서만 실행됩니다.",
+  "Discover country and version-specific rules in response samples and compare them with OpenAPI documentation.": "응답 샘플에서 국가·버전별 규칙을 발견하고, OpenAPI 문서와 다른 부분을 근거와 함께 확인하세요.",
+  "Choose your analysis data": "분석할 데이터를 선택하세요",
+  "Discover hidden API contract patterns from local files.": "로컬 파일을 읽어 API 계약의 숨겨진 패턴을 찾아냅니다.",
+  "Upload response samples": "응답 샘플 업로드",
+  "Discover hidden rules from JSON responses": "JSON 응답 데이터로 숨겨진 규칙 분석",
+  ".JSON · processed locally": ".JSON · 로컬에서만 처리",
+  "Upload OpenAPI specification": "OpenAPI 명세 업로드",
+  "Compare actual responses with API documentation": "실제 데이터와 API 문서를 나란히 비교",
+  "Files are never sent to a server.": "파일은 서버로 전송되지 않습니다.",
+  "View sample format": "샘플 형식 보기",
+  "Try sample data": "샘플 데이터로 체험하기",
+  "Field rule analysis": "필드 규칙 분석",
+  "Select a field to inspect its presence by country and version.": "필드를 선택해 국가 및 버전별 필드 존재 여부를 살펴보세요.",
+  "Recommended requests": "다음에 확인할 요청",
+  "Validate uncertain rules with additional response samples.": "추가 응답 샘플로 불확실한 규칙을 검증하세요.",
+  "Documentation discrepancies": "문서와 실제 API의 차이",
+  "Compare the OpenAPI specification with observed results.": "OpenAPI 명세와 분석 결과를 대조합니다.",
+  "JavaScript is required.": "JavaScript가 필요합니다.",
+  "Workspace": "워크스페이스",
+  "Analysis": "분석",
+  "Rule Discovery": "규칙 탐색",
+  "BlindSpot": "릴리스 검토",
+  "RESOURCES": "리소스",
+  "WORKSPACE": "작업 공간",
+  "LOCAL SESSION": "로컬 세션",
+  "Private by design": "개인정보 보호 설계",
+  "Understand your API.": "API를 이해하세요.",
+  "Beyond the documentation.": "문서 그 이상으로.",
+  "Catch what your": "릴리스 테스트가",
+  "release tests missed.": "놓친 변경을 찾으세요.",
+  "Compare baseline and candidate responses across environments. Surface API drift before it reaches your clients.": "기준 및 후보 응답을 비교해 API 변경을 발견하세요.",
+  "Set up a comparison": "비교 설정",
+  "Analyze field presence across two sets of API observations.": "두 API 관측 데이터의 필드 존재 여부를 분석합니다.",
+  "Baseline response samples": "기준 응답 샘플",
+  "The expected behavior — previous release": "이전 릴리스의 예상 동작",
+  "Candidate response samples": "후보 응답 샘플",
+  "The observed behavior — new release": "새 릴리스의 관측 동작",
+  "Local analysis only. Files never leave the browser.": "로컬 분석만 수행합니다. 파일은 브라우저를 벗어나지 않습니다.",
+  "Load synthetic demo": "예시 데이터 불러오기",
+  "Analyze differences": "차이 분석",
+  "Release health": "릴리스 상태",
+  "Detailed checks": "상세 검사",
+  "Show passed checks": "통과한 검사 표시",
+  "Endpoint / cohort": "엔드포인트 / 그룹",
+  "Field": "필드",
+  "Expected": "예상",
+  "Baseline": "기준",
+  "Candidate": "후보",
+  "Status": "상태",
+  "Evidence": "근거",
+  "Recommended retests": "권장 재검사",
+  "Prioritized by observed changes and missing evidence.": "관측된 변경과 부족한 근거를 기준으로 우선순위를 정합니다.",
+  "Evidence inspector": "근거 확인",
+  "“Passed” means this field-presence check matched enough candidate observations, not a guarantee of client compatibility. A missing parent is unobservable; null is present.": "통과는 충분한 후보 관측에서 필드 존재 여부가 일치했다는 의미이며 호환성을 보장하지 않습니다. 상위 필드가 없으면 관측 불가이며 null은 존재로 간주합니다.",
+  "Evidence-driven": "근거 기반",
+  "Browser-native": "브라우저 기반",
+  "No data upload": "데이터 업로드 없음",
+  "API INTELLIGENCE": "API 분석",
+  "RELEASE INTELLIGENCE": "릴리스 분석",
+  "GET STARTED / 01": "시작하기 / 01",
+  "DISCOVERY ENGINE / 02": "탐색 엔진 / 02",
+  "NEXT ACTIONS / 03": "다음 작업 / 03",
+  "SCHEMA VERIFICATION / 04": "명세 검증 / 04",
+  "DISCOVERED FIELDS": "발견된 필드",
+  "FIELD PRESENCE MATRIX": "필드 존재 매트릭스",
+  "Observed": "관측됨",
+  "LIVE ANALYSIS": "실시간 분석",
+  "COMPARE RELEASES / 01": "릴리스 비교 / 01",
+  "RISK OVERVIEW / 02": "위험 요약 / 02",
+  "OBSERVED DATA": "관측 데이터",
+  "FIELD CHANGE REPORT": "필드 변경 보고서",
+  "ACTION ITEMS / 03": "작업 항목 / 03",
+  "REQUIRED": "필수",
+  "OPTIONAL": "선택"
+};
+export function initLanguage(onChange: () => void) {
+ const select = document.getElementById("language") as HTMLSelectElement;
+ const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+ const nodes: {node: Text; original: string}[] = [];
+ while(walker.nextNode()) { const node = walker.currentNode as Text; if(node.parentElement?.closest("script,style,select,pre")) continue; if(node.data.trim()) nodes.push({node,original:node.data}); }
+ const apply = () => { document.documentElement.lang = language; select.value = language; for(const {node,original} of nodes) { const trimmed = original.trim(); const translated = dictionary[trimmed] ?? Object.entries(dictionary).find(([en]) => trimmed === "↗   "+en || trimmed === "↻   "+en || trimmed === en+" ↗" || trimmed === en+" ↘" || trimmed === "● "+en || trimmed === "◈ "+en || trimmed === "⌘ "+en || trimmed === "○ "+en)?.[1]; node.data = language === "ko" && translated ? original.replace(trimmed,translated) : original; } };
+ apply(); select.addEventListener("change", () => { language = select.value === "ko" ? "ko" : "en"; try { localStorage.setItem(key,language); } catch { /* storage unavailable */ } apply(); onChange(); });
+}
