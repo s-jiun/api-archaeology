@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: "ko-KR"
+reviews:
+  profile: "assertive"
+  high_level_summary: true
+  poem: false
+  review_status: true
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "src/**/*.ts"
+      instructions: |
+        Focus on correctness and reproducibility of inferred API field rules.
+        Check country and app-version boundaries, ambiguous or missing evidence,
+        unsafe assumptions from sparse samples, and deterministic results.
+        Verify OpenAPI parsing and comparisons, including local $ref resolution,
+        required fields, arrays, and clear diagnostics.
+        Flag actionable security, privacy, and performance issues.
+    - path: "test/**/*.ts"
+      instructions: |
+        Check coverage of edge cases, counterexamples, uncertainty, version
+        boundaries, regressions, and deterministic behavior.
+    - path: "samples/**"
+      instructions: |
+        Ensure samples are synthetic, contain no secrets or personal data,
+        and conform to documented input formats.
