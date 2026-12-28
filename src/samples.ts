@@ -79,3 +79,26 @@ export function parseSamples(text: string): Sample[] {
   if (problems.length > 0) throw new SampleError(problems.slice(0, 20));
   return samples;
 }
+
+
+/** Release files accept the existing JSON array or newline-delimited JSON objects.
+ * Empty candidate arrays deliberately represent zero release observations.
+ */
+export function parseReleaseSamples(text: string, allowEmpty = false): Sample[] {
+  const trimmed = text.trim();
+  if (trimmed.startsWith("[")) {
+    if (allowEmpty) {
+      try { const value: unknown = JSON.parse(trimmed); if (Array.isArray(value) && value.length === 0) return []; }
+      catch { /* preserve parseSamples' diagnostic */ }
+    }
+    return parseSamples(trimmed);
+  }
+  if (!trimmed) throw new SampleError(["Expected JSON array or JSONL samples. Use [] for zero candidate observations."]);
+  const lines = trimmed.split(/\r?\n/).filter(line => line.trim());
+  const rows: unknown[] = [];
+  for (const [index, line] of lines.entries()) {
+    try { rows.push(JSON.parse(line)); }
+    catch { throw new SampleError([`JSONL record #${index + 1}: invalid JSON.`]); }
+  }
+  return parseSamples(JSON.stringify(rows));
+}
