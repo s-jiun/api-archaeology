@@ -23,7 +23,6 @@
     "src/openapi.ts",
     "src/index.ts",
     "src/blindspot.ts",
-    "web/main.ts",
     "web/rules.ts",
     "web/blindspot/main.ts"
   ]
