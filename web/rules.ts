@@ -6,14 +6,14 @@ import type { FieldReport, Finding, Probe, Report, Sample, Spec } from "../src/i
 import demoSamples from "../samples/before.json?raw";
 import demoSpec from "../samples/openapi.yaml?raw";
 import demoAnswer from "../samples/one-more-request.json?raw";
-import { TEXT, DASHBOARD_TEXT } from "./i18n.ts";
+import { TEXT, DASHBOARD_TEXT, getLanguage, setLanguage } from "./i18n.ts";
 import type { Lang, PlainKey } from "./i18n.ts";
 
 const $ = (id: string) => document.getElementById(id)!;
 const esc = (x: unknown) => String(x).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const ORDER = ["tentative", "confirmed", "unexplained", "always"];
 
-let lang: Lang = "en";
+let lang: Lang = getLanguage();
 let t = TEXT[lang];
 let samples: Sample[] = [];
 let samplesName = "";
@@ -176,7 +176,7 @@ function renderFindings() {
 function render() {
   document.documentElement.lang = lang;
   document.querySelectorAll<HTMLElement>("[data-t]").forEach((el) => (el.textContent = t[el.dataset.t as PlainKey]));
-  const languageSelect = $("lang") as HTMLSelectElement;
+  const languageSelect = $("language") as HTMLSelectElement;
   languageSelect.value = lang;
   document.querySelectorAll<HTMLElement>("[data-ui]").forEach((el) => {
     const key = el.dataset.ui as keyof typeof DASHBOARD_TEXT.en;
@@ -301,14 +301,11 @@ $("findings").addEventListener("click", async (e) => {
   setTimeout(() => (button.textContent = t.copy), 2000);
 });
 
-$("lang").addEventListener("change", () => {
-  lang = ($("lang") as HTMLSelectElement).value === "ko" ? "ko" : "en";
+$("language").addEventListener("change", () => {
+  lang = ($("language") as HTMLSelectElement).value === "ko" ? "ko" : "en";
+  setLanguage(lang);
   t = TEXT[lang];
   change = null;
-  try {
-    localStorage.setItem("lang", lang);
-    localStorage.setItem("api-archaeology-language",lang);
-  } catch { /* storage is off: the choice lasts until reload */ }
   render();
 });
 $("demo").addEventListener("click", loadDemo);
@@ -333,10 +330,4 @@ function onFile(id: string, use: (text: string, name: string) => void) {
 onFile("samples-file", (text, name) => load(parseSamples(text), demo ? null : spec, { demo: false, samples: name }));
 onFile("spec-file", (text, name) => load(samples, parseSpec(text), { spec: name }));
 
-try {
-  if (localStorage.getItem("lang") === "ko" || localStorage.getItem("api-archaeology-language") === "ko") {
-    lang = "ko";
-    t = TEXT.ko;
-  }
-} catch { /* storage is off: stay with English */ }
 loadDemo();
