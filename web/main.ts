@@ -10,6 +10,7 @@ import candidateDemo from "../samples/release-candidate.json" with { type: "json
 const element = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const labels: Record<CheckStatus, string> = {passed:"Passed", changed:"Changed", untested:"Untested", insufficient:"Insufficient"};
 let report: ReleaseReport | undefined;
+let latestAnalysis = 0;
 let baseline: Sample[] = [], candidate: Sample[] = [];
 const text = (tag: string, content: string, className = "") => {
   const node = document.createElement(tag); node.textContent = content; node.className = className; return node;
@@ -79,6 +80,7 @@ function analyze(before: Sample[], after: Sample[], source: string) {
   }
 }
 function demo() {
+  latestAnalysis++;
   element<HTMLFormElement>("upload").reset();
   analyze(parseReleaseSamples(JSON.stringify(baselineDemo)),parseReleaseSamples(JSON.stringify(candidateDemo), true),"Synthetic parcel API demo · no real user data");
 }
@@ -88,10 +90,13 @@ element<HTMLFormElement>("upload").onsubmit = async (event) => {
   event.preventDefault();
   const before = element<HTMLInputElement>("baseline").files?.[0], after = element<HTMLInputElement>("candidate").files?.[0];
   if (!before || !after) return;
+  const analysis = ++latestAnalysis;
   try {
     const [b,a] = await Promise.all([before.text(),after.text()]);
+    if (analysis !== latestAnalysis) return;
     analyze(parseReleaseSamples(b),parseReleaseSamples(a,true),`Local files: ${before.name} / ${after.name}`);
   } catch (error) {
+    if (analysis !== latestAnalysis) return;
     element("error").textContent = (error as Error).message; element("error").hidden = false;
     element("results").hidden = true; element("retests").hidden = true; element("evidence").hidden = true;
     report = undefined; baseline = []; candidate = []; element("source").textContent = "";

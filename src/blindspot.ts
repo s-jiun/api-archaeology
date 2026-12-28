@@ -58,15 +58,46 @@ function group(samples: Sample[]): Map<string, Group> {
   });
   return groups;
 }
-function counts(rows: Row[], path: string, parent: string) {
-  let present = 0, absent = 0, unknown = 0;
-  const yes: number[] = [], no: number[] = [];
-  for (const r of rows) {
-    if (r.seen.fields.has(path)) { present++; yes.push(r.index); }
-    else if (r.seen.containers.has(parent)) { absent++; no.push(r.index); }
-    else unknown++;
+type FieldTally = { present: number; firstPresent: number; presentWithParent: number; parentPrefix: number };
+function summarize(rows: Row[], parents: Map<string, string>) {
+  const containers = new Map<string, number[]>();
+  const fields = new Map<string, FieldTally>();
+  for (const { index, seen } of rows) {
+    for (const parent of seen.containers) {
+      const indices = containers.get(parent);
+      if (indices) indices.push(index);
+      else containers.set(parent, [index]);
+    }
+    for (const path of seen.fields.keys()) {
+      const parent = parents.get(path);
+      if (parent === undefined) continue;
+      let field = fields.get(path);
+      if (!field) {
+        field = { present: 0, firstPresent: index, presentWithParent: 0, parentPrefix: 0 };
+        fields.set(path, field);
+      }
+      field.present++;
+      if (seen.containers.has(parent)) {
+        field.presentWithParent++;
+        // The first gap in this prefix is the first observed absence.
+        if (containers.get(parent)!.length === field.parentPrefix + 1) field.parentPrefix++;
+      }
+    }
   }
-  return { tally: { present, absent, unknown }, yes, no };
+  return { containers, fields, size: rows.length };
+}
+function counts(group: ReturnType<typeof summarize> | undefined, path: string, parent: string) {
+  const field = group?.fields.get(path);
+  const indices = group?.containers.get(parent);
+  const present = field?.present ?? 0;
+  // A path can be present without its selected parent when literal keys collide
+  // with dotted paths. Subtract only the observations counted in both groups.
+  const absent = (indices?.length ?? 0) - (field?.presentWithParent ?? 0);
+  return {
+    tally: { present, absent, unknown: (group?.size ?? 0) - present - absent },
+    firstPresent: field?.firstPresent,
+    firstAbsent: absent > 0 ? indices?.[field?.parentPrefix ?? 0] : undefined,
+  };
 }
 const order = (a: Cohort, b: Cohort) => a.endpoint.localeCompare(b.endpoint) || a.country.localeCompare(b.country) || compareVersions(a.version, b.version);
 
@@ -84,20 +115,23 @@ export function compareRelease(baseline: Sample[], candidate: Sample[], options:
   }
   const checks: PresenceCheck[] = [], noExpectationCohorts: Cohort[] = [];
   for (const [id, g] of old) {
-    const target = next.get(id)?.rows ?? [];
+    const parents = endpointFields.get(g.cohort.endpoint)!;
+    const baselineTally = summarize(g.rows, parents);
+    const target = next.get(id);
+    const candidateTally = target && summarize(target.rows, parents);
     const start = checks.length;
-    for (const [path, parent] of endpointFields.get(g.cohort.endpoint) ?? []) {
-      const base = counts(g.rows, path, parent);
+    for (const [path, parent] of parents) {
+      const base = counts(baselineTally, path, parent);
       const { present, absent } = base.tally;
       if (present + absent < min || (present > 0 && absent > 0)) continue;
       const expected = present > 0 ? "present" : "absent";
-      const result = counts(target, path, parent);
-      const matches = expected === "present" ? result.yes : result.no;
-      const violations = expected === "present" ? result.no : result.yes;
-      const status: CheckStatus = violations.length ? "changed" : matches.length === 0 ? "untested" : matches.length < min ? "insufficient" : "passed";
+      const result = counts(candidateTally, path, parent);
+      const matches = expected === "present" ? result.tally.present : result.tally.absent;
+      const counterexample = expected === "present" ? result.firstAbsent : result.firstPresent;
+      const status: CheckStatus = counterexample !== undefined ? "changed" : matches === 0 ? "untested" : matches < min ? "insufficient" : "passed";
       checks.push({ ...g.cohort, path, expected, status, baseline: base.tally, candidate: result.tally,
-        baselineSample: (expected === "present" ? base.yes : base.no)[0],
-        ...(violations.length ? { counterexample: violations[0] } : {}) });
+        baselineSample: (expected === "present" ? base.firstPresent : base.firstAbsent)!,
+        ...(counterexample !== undefined ? { counterexample } : {}) });
     }
     if (checks.length === start) noExpectationCohorts.push(g.cohort);
   }

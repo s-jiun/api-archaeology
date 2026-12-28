@@ -67,3 +67,19 @@ test("JSONL and empty candidate arrays; original validation preserved", () => {
   assert.throws(()=>parseReleaseSamples("broken"), /invalid JSON/);
   assert.equal(field(compareRelease(old,parseReleaseSamples("[]",true)),"KR","1.0")?.status,"untested");
 });
+
+test("evidence uses the first matching sample even with missing parents and dotted keys", () => {
+  const old = samples("KR","1.0",{data:{pickupWindow:null}});
+  const next = [
+    ...samples("KR","1.0",{},1),
+    ...samples("KR","1.0",{"data.pickupWindow":null},1),
+    ...samples("KR","1.0",{data:{pickupWindow:null}},1),
+    ...samples("KR","1.0",{data:{}},1),
+    ...samples("KR","1.0",{data:{pickupWindow:null}},1),
+    ...samples("KR","1.0",{data:{}},1),
+  ];
+  const check = field(compareRelease(old,next),"KR","1.0","data.pickupWindow");
+  assert.deepEqual(check?.candidate,{present:3,absent:2,unknown:1});
+  assert.equal(check?.baselineSample,0);
+  assert.equal(check?.counterexample,3);
+});
