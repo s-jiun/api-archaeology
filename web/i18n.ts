@@ -3,7 +3,7 @@
 export type Lang = "en" | "ko";
 
 const en = {
-  title: "API Archaeology",
+  title: "Blind Spot",
   blindspot: "BlindSpot release review",
   tagline: "Your API docs are mostly right. We find the part that isn't, and prove it.",
   privacy: "Files are analysed in this browser and never uploaded.",
@@ -67,7 +67,7 @@ const en = {
 };
 
 const ko: typeof en = {
-  title: "API Archaeology",
+  title: "Blind Spot",
   blindspot: "BlindSpot 릴리스 검토",
   tagline: "API 문서는 대부분 맞습니다. 틀린 부분을 찾아 증명해 드립니다.",
   privacy: "파일은 이 브라우저 안에서만 분석하며 업로드하지 않습니다.",
@@ -183,14 +183,23 @@ export const DASHBOARD_TEXT = { en: {
   "findingsDescription": "OpenAPI 명세와 분석 결과를 대조합니다."
 } } as const;
 
-// Compatibility helpers for the BlindSpot dashboard UI.
-export type Language = "en" | "ko";
-/** Both pages read and write this key, so a choice on one applies to the other. */
-export const LANGUAGE_KEY = "api-archaeology-language";
-export let language: Language = "en";
-try { if (localStorage.getItem(LANGUAGE_KEY) === "ko") language = "ko"; } catch { /* storage unavailable */ }
+// Shared language state for Rule Discovery and BlindSpot.
+export type Language = Lang;
+export const LANGUAGE_STORAGE_KEY = "blind-spot-language";
+const LEGACY_KEYS = ["api-archaeology-language", "lang"] as const;
+export function getLanguage(): Language {
+  try {
+    const selected = localStorage.getItem(LANGUAGE_STORAGE_KEY) ?? LEGACY_KEYS.map(key => localStorage.getItem(key)).find(value => value !== null);
+    return selected === "ko" ? "ko" : "en";
+  } catch { return "en"; }
+}
+export let language: Language = getLanguage();
+export function setLanguage(next: Language) {
+  language = next;
+  try { localStorage.setItem(LANGUAGE_STORAGE_KEY, next); } catch { /* session-only preference */ }
+}
 export const t = (en: string, ko: string) => language === "ko" ? ko : en;
-const dictionary: Record<string,string> = {
+const dictionary: Record<string, string> = {
   "All analysis runs locally in your browser.": "모든 분석은 브라우저 안에서만 실행됩니다.",
   "Discover country and version-specific rules in response samples and compare them with OpenAPI documentation.": "응답 샘플에서 국가·버전별 규칙을 발견하고, OpenAPI 문서와 다른 부분을 근거와 함께 확인하세요.",
   "Choose your analysis data": "분석할 데이터를 선택하세요",
@@ -268,10 +277,33 @@ const dictionary: Record<string,string> = {
   "OPTIONAL": "선택"
 };
 export function initLanguage(onChange: () => void) {
- const select = document.getElementById("language") as HTMLSelectElement;
- const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
- const nodes: {node: Text; original: string}[] = [];
- while(walker.nextNode()) { const node = walker.currentNode as Text; if(node.parentElement?.closest("script,style,select,pre")) continue; if(node.data.trim()) nodes.push({node,original:node.data}); }
- const apply = () => { document.documentElement.lang = language; select.value = language; for(const {node,original} of nodes) { const trimmed = original.trim(); const translated = dictionary[trimmed] ?? Object.entries(dictionary).find(([en]) => trimmed === "↗   "+en || trimmed === "↻   "+en || trimmed === en+" ↗" || trimmed === en+" ↘" || trimmed === "● "+en || trimmed === "◈ "+en || trimmed === "⌘ "+en || trimmed === "○ "+en)?.[1]; node.data = language === "ko" && translated ? original.replace(trimmed,translated) : original; } };
- apply(); select.addEventListener("change", () => { language = select.value === "ko" ? "ko" : "en"; try { localStorage.setItem(LANGUAGE_KEY,language); } catch { /* storage unavailable */ } apply(); onChange(); });
+  const select = document.getElementById("language") as HTMLSelectElement | null;
+  if (!select) return;
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  const nodes: {node: Text; original: string}[] = [];
+  while (walker.nextNode()) {
+    const node = walker.currentNode as Text;
+    if (node.parentElement?.closest("script,style,select,pre")) continue;
+    if (node.data.trim()) nodes.push({node,original:node.data});
+  }
+  const translate = (original: string) => {
+    const trimmed = original.trim();
+    const exact = dictionary[trimmed];
+    if (exact) return original.replace(trimmed,exact);
+    const prefixed = /^(?:[↗↻●◈⌘○]\s*)+/.exec(trimmed)?.[0] ?? "";
+    const suffix = /\s*[↗↘]$/.exec(trimmed)?.[0] ?? "";
+    const core = trimmed.slice(prefixed.length,trimmed.length-suffix.length).trim();
+    return dictionary[core] ? original.replace(core,dictionary[core]) : original;
+  };
+  const apply = () => {
+    document.documentElement.lang = language;
+    select.value = language;
+    for (const {node,original} of nodes) node.data = language === "ko" ? translate(original) : original;
+  };
+  apply();
+  select.addEventListener("change", () => {
+    setLanguage(select.value === "ko" ? "ko" : "en");
+    apply();
+    onChange();
+  });
 }
