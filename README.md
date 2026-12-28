@@ -7,7 +7,7 @@ countries and app versions. When the samples cannot settle a rule, it names the
 next request to send. It also compares the samples with your OpenAPI file and
 points to the line that is wrong and the responses that show it.
 
-Status: the rule engine and a local BlindSpot release-review web demo are available.
+Status: the engine, rule-discovery web app, and BlindSpot release-review demo are available.
 
 ## Run
 
@@ -19,6 +19,8 @@ Needs Node 22.18 or later.
     npm run demo:after   # same data plus that one request: "confirmed"
     npm test
     npm run bench
+    npm run dev          # rule-discovery web app (BlindSpot at /blindspot/)
+    npm run build        # both web apps into dist/
 
 The engine (`src/index.ts`) uses no Node APIs, so it can run in the browser and
 samples do not have to leave the user's machine. Its one dependency is `yaml`.
@@ -80,7 +82,7 @@ BlindSpot is a separate workflow for comparing a baseline recording with
 candidate test observations, even when the published schema did not change.
 
     npm ci
-    npm run dev         # browser demo (synthetic parcel API)
+    npm run dev         # open /blindspot/ for the release-review demo
     npm run demo:release
     npm run release -- samples/release-baseline.json samples/release-candidate.json --json
     npm run typecheck

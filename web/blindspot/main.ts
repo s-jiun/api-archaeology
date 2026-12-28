@@ -1,5 +1,5 @@
 /// <reference types="vite/client" />
-import "./style.css";
+import "./blindspot.css";
 import { compareRelease } from "../src/blindspot.ts";
 import type { ReleaseReport, CheckStatus } from "../src/blindspot.ts";
 import { parseReleaseSamples } from "../src/samples.ts";
