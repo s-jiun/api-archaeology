@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", "module": "NodeNext", "moduleResolution": "NodeNext",
+    "strict": true, "noUncheckedIndexedAccess": false, "noEmit": true,
+    "allowImportingTsExtensions": true, "erasableSyntaxOnly": true, "lib": ["ES2023", "DOM"], "types": []
+  },
+  "include": ["src/samples.ts", "src/infer.ts", "src/describe.ts", "src/shop.ts", "src/openapi.ts", "src/index.ts"]
+}

@@ -1,0 +1,3269 @@
+[
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_11704",
+   "status": "PAID",
+   "total": 88921,
+   "items": [
+    {
+     "sku": "sku_521",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_466",
+     "quantity": 1
+    }
+   ],
+   "legacyStatus": 4
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_155948",
+   "status": "DELIVERED",
+   "total": 47656,
+   "items": [],
+   "legacyStatus": 3,
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_296330",
+   "status": "DELIVERED",
+   "total": 23278,
+   "items": [
+    {
+     "sku": "sku_190",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_154",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_547",
+     "quantity": 3
+    }
+   ],
+   "legacyStatus": 0
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_621624",
+   "status": "DELIVERED",
+   "total": 87939,
+   "items": [
+    {
+     "sku": "sku_921",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_39",
+     "quantity": 1
+    }
+   ],
+   "legacyStatus": 3,
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_88106",
+   "status": "DELIVERED",
+   "total": 34207,
+   "items": [
+    {
+     "sku": "sku_468",
+     "quantity": 3
+    }
+   ],
+   "legacyStatus": 6
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_356334",
+   "status": "PAID",
+   "total": 12996,
+   "items": [
+    {
+     "sku": "sku_322",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_632",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_43",
+     "quantity": 3
+    }
+   ],
+   "legacyStatus": 8
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_655244",
+   "status": "DELIVERED",
+   "total": 11533,
+   "items": [
+    {
+     "sku": "sku_649",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_960",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_548568",
+   "status": "DELIVERED",
+   "total": 1512,
+   "items": [
+    {
+     "sku": "sku_328",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_549",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_429994",
+   "status": "SHIPPED",
+   "total": 67469,
+   "items": [
+    {
+     "sku": "sku_312",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_9",
+     "quantity": 1
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_14401",
+   "status": "SHIPPED",
+   "total": 54540,
+   "items": [
+    {
+     "sku": "sku_994",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_986",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_139064",
+   "status": "DELIVERED",
+   "total": 46623,
+   "items": [
+    {
+     "sku": "sku_160",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_210",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_990242",
+   "status": "SHIPPED",
+   "total": 67280,
+   "items": [
+    {
+     "sku": "sku_489",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_584",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_853",
+     "quantity": 1
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_180205",
+   "status": "PAID",
+   "total": 40506,
+   "items": [
+    {
+     "sku": "sku_170",
+     "quantity": 1
+    }
+   ],
+   "deliverySlot": "AM",
+   "giftMessage": "Happy birthday!",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_876305",
+   "status": "DELIVERED",
+   "total": 6410,
+   "items": [],
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_368247",
+   "status": "SHIPPED",
+   "total": 72237,
+   "items": [
+    {
+     "sku": "sku_800",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_798",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "PM",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_776483",
+   "status": "PAID",
+   "total": 23697,
+   "items": [
+    {
+     "sku": "sku_827",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_429",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_920",
+     "quantity": 1
+    }
+   ],
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_404038",
+   "status": "DELIVERED",
+   "total": 50615,
+   "items": [
+    {
+     "sku": "sku_338",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_986039",
+   "status": "DELIVERED",
+   "total": 45607,
+   "items": [
+    {
+     "sku": "sku_697",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "PM",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_693301",
+   "status": "SHIPPED",
+   "total": 55874,
+   "items": [
+    {
+     "sku": "sku_383",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_90",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_732",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "AM",
+   "giftMessage": "Happy birthday!",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_720357",
+   "status": "DELIVERED",
+   "total": 71576,
+   "items": [
+    {
+     "sku": "sku_962",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_978",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_538",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "DE",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_725523",
+   "status": "SHIPPED",
+   "total": 54477,
+   "items": [
+    {
+     "sku": "sku_831",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_559534",
+   "status": "SHIPPED",
+   "total": 80922,
+   "items": [
+    {
+     "sku": "sku_153",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_286",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_392",
+     "quantity": 3
+    }
+   ],
+   "legacyStatus": 7
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_278731",
+   "status": "SHIPPED",
+   "total": 84334,
+   "items": [
+    {
+     "sku": "sku_795",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_909",
+     "quantity": 3
+    }
+   ],
+   "legacyStatus": 7,
+   "giftMessage": "Happy birthday!",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_752623",
+   "status": "PAID",
+   "total": 8426,
+   "items": [
+    {
+     "sku": "sku_271",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_262",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_719",
+     "quantity": 1
+    }
+   ],
+   "legacyStatus": 4,
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_85451",
+   "status": "SHIPPED",
+   "total": 72030,
+   "items": [
+    {
+     "sku": "sku_271",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_106",
+     "quantity": 2
+    }
+   ],
+   "legacyStatus": 3,
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_772273",
+   "status": "PAID",
+   "total": 63266,
+   "items": [
+    {
+     "sku": "sku_36",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_717",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_281",
+     "quantity": 3
+    }
+   ],
+   "legacyStatus": 5,
+   "giftMessage": "Happy birthday!",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_106736",
+   "status": "DELIVERED",
+   "total": 63408,
+   "items": [
+    {
+     "sku": "sku_517",
+     "quantity": 1
+    }
+   ],
+   "legacyStatus": 4
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_162270",
+   "status": "DELIVERED",
+   "total": 16341,
+   "items": [],
+   "deliverySlot": "AM",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_33440",
+   "status": "DELIVERED",
+   "total": 83897,
+   "items": [
+    {
+     "sku": "sku_575",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "AM",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_595270",
+   "status": "DELIVERED",
+   "total": 77067,
+   "items": [],
+   "deliverySlot": "PM",
+   "giftMessage": "Happy birthday!",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_920438",
+   "status": "PAID",
+   "total": 14970,
+   "items": [
+    {
+     "sku": "sku_347",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_707699",
+   "status": "DELIVERED",
+   "total": 58384,
+   "items": [
+    {
+     "sku": "sku_688",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_403",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "AM",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_598213",
+   "status": "DELIVERED",
+   "total": 39387,
+   "items": [
+    {
+     "sku": "sku_241",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_519",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "AM",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_553896",
+   "status": "SHIPPED",
+   "total": 60354,
+   "items": [
+    {
+     "sku": "sku_77",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_945",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_975648",
+   "status": "PAID",
+   "total": 69638,
+   "items": [
+    {
+     "sku": "sku_224",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_534571",
+   "status": "DELIVERED",
+   "total": 15984,
+   "items": [
+    {
+     "sku": "sku_173",
+     "quantity": 1
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_6562",
+   "status": "SHIPPED",
+   "total": 60841,
+   "items": [
+    {
+     "sku": "sku_535",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_300056",
+   "status": "PAID",
+   "total": 58106,
+   "items": [],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_818870",
+   "status": "DELIVERED",
+   "total": 52750,
+   "items": [
+    {
+     "sku": "sku_527",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_613",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_599",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_859299",
+   "status": "DELIVERED",
+   "total": 57407,
+   "items": [],
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_905940",
+   "status": "PAID",
+   "total": 68242,
+   "items": [
+    {
+     "sku": "sku_824",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_183",
+     "quantity": 1
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "FR",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_107831",
+   "status": "PAID",
+   "total": 85454,
+   "items": [],
+   "deliverySlot": "AM",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_524",
+   "status": "DELIVERED",
+   "total": 1380,
+   "items": [
+    {
+     "sku": "sku_507",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_608",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_770",
+     "quantity": 1
+    }
+   ],
+   "legacyStatus": 3
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_539535",
+   "status": "DELIVERED",
+   "total": 35209,
+   "items": [
+    {
+     "sku": "sku_246",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_398",
+     "quantity": 1
+    }
+   ],
+   "legacyStatus": 6,
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_97596",
+   "status": "SHIPPED",
+   "total": 85096,
+   "items": [
+    {
+     "sku": "sku_583",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_862",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_196",
+     "quantity": 1
+    }
+   ],
+   "legacyStatus": 3,
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_456329",
+   "status": "SHIPPED",
+   "total": 1810,
+   "items": [],
+   "legacyStatus": 5
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_43037",
+   "status": "SHIPPED",
+   "total": 70485,
+   "items": [
+    {
+     "sku": "sku_541",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_985",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_333",
+     "quantity": 3
+    }
+   ],
+   "legacyStatus": 7
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_694835",
+   "status": "DELIVERED",
+   "total": 29877,
+   "items": [
+    {
+     "sku": "sku_795",
+     "quantity": 2
+    }
+   ],
+   "legacyStatus": 6,
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_578183",
+   "status": "PAID",
+   "total": 42282,
+   "items": [
+    {
+     "sku": "sku_904",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_14",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "AM",
+   "giftMessage": "Happy birthday!",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_402246",
+   "status": "PAID",
+   "total": 61961,
+   "items": [
+    {
+     "sku": "sku_798",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_780",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_945589",
+   "status": "DELIVERED",
+   "total": 31476,
+   "items": [
+    {
+     "sku": "sku_795",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_399",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_496",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "PM",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_749442",
+   "status": "SHIPPED",
+   "total": 65914,
+   "items": [
+    {
+     "sku": "sku_820",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_790",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_777407",
+   "status": "SHIPPED",
+   "total": 39263,
+   "items": [
+    {
+     "sku": "sku_990",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_657",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_570",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_607084",
+   "status": "DELIVERED",
+   "total": 9895,
+   "items": [],
+   "deliverySlot": "PM",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_317636",
+   "status": "SHIPPED",
+   "total": 32126,
+   "items": [
+    {
+     "sku": "sku_220",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_467",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_102",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "AM",
+   "invoiceUrl": "https://shop.example/invoices/625076",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_803466",
+   "status": "DELIVERED",
+   "total": 61524,
+   "items": [],
+   "deliverySlot": "AM",
+   "invoiceUrl": "https://shop.example/invoices/588230",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_434895",
+   "status": "PAID",
+   "total": 10381,
+   "items": [
+    {
+     "sku": "sku_688",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "PM",
+   "invoiceUrl": "https://shop.example/invoices/660200"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_86499",
+   "status": "PAID",
+   "total": 52472,
+   "items": [
+    {
+     "sku": "sku_894",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_255",
+     "quantity": 1
+    }
+   ],
+   "deliverySlot": "AM",
+   "invoiceUrl": "https://shop.example/invoices/710495",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_769617",
+   "status": "DELIVERED",
+   "total": 41478,
+   "items": [
+    {
+     "sku": "sku_836",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_52",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_809",
+     "quantity": 1
+    }
+   ],
+   "deliverySlot": "AM",
+   "invoiceUrl": "https://shop.example/invoices/791590"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_508949",
+   "status": "DELIVERED",
+   "total": 63830,
+   "items": [
+    {
+     "sku": "sku_288",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_948",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "AM",
+   "invoiceUrl": "https://shop.example/invoices/495087"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_97427",
+   "status": "PAID",
+   "total": 24580,
+   "items": [
+    {
+     "sku": "sku_827",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_788",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_327",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "AM",
+   "invoiceUrl": "https://shop.example/invoices/474642",
+   "giftMessage": "Happy birthday!",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_334172",
+   "status": "SHIPPED",
+   "total": 24393,
+   "items": [
+    {
+     "sku": "sku_945",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_75",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "PM",
+   "invoiceUrl": "https://shop.example/invoices/708572"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "JP",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_785948",
+   "status": "DELIVERED",
+   "total": 75695,
+   "items": [
+    {
+     "sku": "sku_134",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "AM",
+   "invoiceUrl": "https://shop.example/invoices/23410",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_215623",
+   "status": "SHIPPED",
+   "total": 22596,
+   "items": [
+    {
+     "sku": "sku_707",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_981",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_252",
+     "quantity": 2
+    }
+   ],
+   "legacyStatus": 4
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_44187",
+   "status": "DELIVERED",
+   "total": 86795,
+   "items": [
+    {
+     "sku": "sku_10",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_222",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_57",
+     "quantity": 1
+    }
+   ],
+   "legacyStatus": 7,
+   "giftMessage": "Happy birthday!",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_557931",
+   "status": "DELIVERED",
+   "total": 40868,
+   "items": [
+    {
+     "sku": "sku_926",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_4",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_462",
+     "quantity": 3
+    }
+   ],
+   "legacyStatus": 7
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_710015",
+   "status": "DELIVERED",
+   "total": 36734,
+   "items": [],
+   "legacyStatus": 6,
+   "customsNumber": "P162725",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_561396",
+   "status": "PAID",
+   "total": 23531,
+   "items": [
+    {
+     "sku": "sku_576",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_881",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_424",
+     "quantity": 3
+    }
+   ],
+   "legacyStatus": 4,
+   "customsNumber": "P768109",
+   "giftMessage": "Happy birthday!",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_825850",
+   "status": "PAID",
+   "total": 12521,
+   "items": [],
+   "legacyStatus": 2,
+   "customsNumber": "P807479",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_344761",
+   "status": "SHIPPED",
+   "total": 11030,
+   "items": [],
+   "deliverySlot": "AM",
+   "customsNumber": "P735788",
+   "invoiceUrl": "https://shop.example/invoices/266987",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_573651",
+   "status": "PAID",
+   "total": 43120,
+   "items": [
+    {
+     "sku": "sku_174",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "AM",
+   "customsNumber": "P769011",
+   "invoiceUrl": "https://shop.example/invoices/470178"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_873802",
+   "status": "PAID",
+   "total": 69340,
+   "items": [
+    {
+     "sku": "sku_662",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_795",
+     "quantity": 2
+    }
+   ],
+   "deliverySlot": "AM",
+   "customsNumber": "P1114",
+   "invoiceUrl": "https://shop.example/invoices/817986"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_88700",
+   "status": "DELIVERED",
+   "total": 85767,
+   "items": [],
+   "couponId": "cpn_140",
+   "deliverySlot": "PM",
+   "customsNumber": "P168541",
+   "invoiceUrl": "https://shop.example/invoices/838035",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_466828",
+   "status": "SHIPPED",
+   "total": 29784,
+   "items": [
+    {
+     "sku": "sku_640",
+     "quantity": 2
+    }
+   ],
+   "couponId": "cpn_130",
+   "deliverySlot": "AM",
+   "customsNumber": "P355547",
+   "invoiceUrl": "https://shop.example/invoices/128231",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_2460",
+   "status": "SHIPPED",
+   "total": 86049,
+   "items": [
+    {
+     "sku": "sku_983",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_655",
+     "quantity": 1
+    }
+   ],
+   "couponId": "cpn_734",
+   "deliverySlot": "AM",
+   "customsNumber": "P165226",
+   "invoiceUrl": "https://shop.example/invoices/991424"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_795591",
+   "status": "SHIPPED",
+   "total": 84183,
+   "items": [
+    {
+     "sku": "sku_430",
+     "quantity": 2,
+     "bundleId": "bnd_74"
+    },
+    {
+     "sku": "sku_642",
+     "quantity": 1,
+     "bundleId": "bnd_94"
+    }
+   ],
+   "couponId": "cpn_911",
+   "deliverySlot": "AM",
+   "invoiceUrl": "https://shop.example/invoices/688032"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_465260",
+   "status": "SHIPPED",
+   "total": 44689,
+   "items": [
+    {
+     "sku": "sku_350",
+     "quantity": 2,
+     "bundleId": "bnd_92"
+    },
+    {
+     "sku": "sku_161",
+     "quantity": 2,
+     "bundleId": "bnd_7"
+    }
+   ],
+   "couponId": null,
+   "deliverySlot": "PM",
+   "invoiceUrl": "https://shop.example/invoices/549851"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_768462",
+   "status": "DELIVERED",
+   "total": 41700,
+   "items": [
+    {
+     "sku": "sku_886",
+     "quantity": 2,
+     "bundleId": "bnd_16"
+    },
+    {
+     "sku": "sku_276",
+     "quantity": 3,
+     "bundleId": "bnd_56"
+    },
+    {
+     "sku": "sku_766",
+     "quantity": 3,
+     "bundleId": "bnd_46"
+    }
+   ],
+   "couponId": null,
+   "deliverySlot": "AM",
+   "invoiceUrl": "https://shop.example/invoices/614064",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_623301",
+   "status": "PAID",
+   "total": 27827,
+   "items": [
+    {
+     "sku": "sku_85",
+     "quantity": 2,
+     "bundleId": "bnd_54"
+    },
+    {
+     "sku": "sku_135",
+     "quantity": 1,
+     "bundleId": "bnd_60"
+    }
+   ],
+   "couponId": "cpn_259",
+   "deliverySlot": "AM",
+   "invoiceUrl": "https://shop.example/invoices/715754",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_268576",
+   "status": "DELIVERED",
+   "total": 80527,
+   "items": [
+    {
+     "sku": "sku_513",
+     "quantity": 1,
+     "bundleId": "bnd_54"
+    },
+    {
+     "sku": "sku_800",
+     "quantity": 1,
+     "bundleId": "bnd_95"
+    }
+   ],
+   "couponId": "cpn_264",
+   "deliverySlot": "PM",
+   "invoiceUrl": "https://shop.example/invoices/892607"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_761979",
+   "status": "PAID",
+   "total": 35727,
+   "items": [
+    {
+     "sku": "sku_794",
+     "quantity": 1,
+     "bundleId": "bnd_4"
+    },
+    {
+     "sku": "sku_809",
+     "quantity": 1,
+     "bundleId": "bnd_16"
+    }
+   ],
+   "couponId": "cpn_130",
+   "deliverySlot": "PM",
+   "invoiceUrl": "https://shop.example/invoices/311345"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_684809",
+   "status": "DELIVERED",
+   "total": 21502,
+   "items": [
+    {
+     "sku": "sku_824",
+     "quantity": 3
+    }
+   ],
+   "taxBreakdown": {
+    "state": 151,
+    "city": 69
+   },
+   "legacyStatus": 5,
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_915502",
+   "status": "SHIPPED",
+   "total": 52848,
+   "items": [],
+   "taxBreakdown": {
+    "state": 378,
+    "city": 52
+   },
+   "legacyStatus": 1,
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "2.4",
+  "response": {
+   "id": "ord_687155",
+   "status": "SHIPPED",
+   "total": 47992,
+   "items": [],
+   "taxBreakdown": {
+    "state": 373,
+    "city": 161
+   },
+   "legacyStatus": 4,
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_528066",
+   "status": "DELIVERED",
+   "total": 11785,
+   "items": [
+    {
+     "sku": "sku_966",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_585",
+     "quantity": 3
+    }
+   ],
+   "taxBreakdown": {
+    "state": 302,
+    "city": 178
+   },
+   "legacyStatus": 6,
+   "giftMessage": "Happy birthday!",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_920840",
+   "status": "SHIPPED",
+   "total": 27266,
+   "items": [
+    {
+     "sku": "sku_143",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_914",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_147",
+     "quantity": 1
+    }
+   ],
+   "taxBreakdown": {
+    "state": 217,
+    "city": 150
+   },
+   "legacyStatus": 4
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "2.5",
+  "response": {
+   "id": "ord_525013",
+   "status": "SHIPPED",
+   "total": 67488,
+   "items": [
+    {
+     "sku": "sku_739",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_409",
+     "quantity": 1
+    }
+   ],
+   "taxBreakdown": {
+    "state": 490,
+    "city": 102
+   },
+   "legacyStatus": 1
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_273323",
+   "status": "SHIPPED",
+   "total": 8002,
+   "items": [
+    {
+     "sku": "sku_459",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_638",
+     "quantity": 2
+    }
+   ],
+   "taxBreakdown": {
+    "state": 491,
+    "city": 90
+   },
+   "deliverySlot": "PM",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_511782",
+   "status": "PAID",
+   "total": 5553,
+   "items": [
+    {
+     "sku": "sku_77",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_181",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_57",
+     "quantity": 3
+    }
+   ],
+   "taxBreakdown": {
+    "state": 200,
+    "city": 40
+   },
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.0",
+  "response": {
+   "id": "ord_198592",
+   "status": "PAID",
+   "total": 11920,
+   "items": [
+    {
+     "sku": "sku_866",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_870",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_728",
+     "quantity": 1
+    }
+   ],
+   "taxBreakdown": {
+    "state": 319,
+    "city": 2
+   },
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_208063",
+   "status": "PAID",
+   "total": 71102,
+   "items": [],
+   "taxBreakdown": {
+    "state": 382,
+    "city": 38
+   },
+   "deliverySlot": "PM",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_558300",
+   "status": "DELIVERED",
+   "total": 20404,
+   "items": [
+    {
+     "sku": "sku_440",
+     "quantity": 1
+    }
+   ],
+   "taxBreakdown": {
+    "state": 435,
+    "city": 128
+   },
+   "deliverySlot": "PM",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_968138",
+   "status": "DELIVERED",
+   "total": 28328,
+   "items": [
+    {
+     "sku": "sku_791",
+     "quantity": 1
+    },
+    {
+     "sku": "sku_286",
+     "quantity": 1
+    }
+   ],
+   "taxBreakdown": {
+    "state": 241,
+    "city": 183
+   },
+   "deliverySlot": "PM",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_616368",
+   "status": "SHIPPED",
+   "total": 32952,
+   "items": [
+    {
+     "sku": "sku_835",
+     "quantity": 2
+    }
+   ],
+   "taxBreakdown": {
+    "state": 456,
+    "city": 143
+   },
+   "deliverySlot": "PM",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_730117",
+   "status": "DELIVERED",
+   "total": 87585,
+   "items": [
+    {
+     "sku": "sku_748",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_162",
+     "quantity": 3
+    },
+    {
+     "sku": "sku_623",
+     "quantity": 2
+    }
+   ],
+   "taxBreakdown": {
+    "state": 373,
+    "city": 30
+   },
+   "deliverySlot": "AM",
+   "giftMessage": "Happy birthday!"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.2",
+  "response": {
+   "id": "ord_602117",
+   "status": "DELIVERED",
+   "total": 61038,
+   "items": [
+    {
+     "sku": "sku_483",
+     "quantity": 2
+    },
+    {
+     "sku": "sku_15",
+     "quantity": 1
+    }
+   ],
+   "taxBreakdown": {
+    "state": 78,
+    "city": 2
+   },
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_116045",
+   "status": "SHIPPED",
+   "total": 52062,
+   "items": [
+    {
+     "sku": "sku_262",
+     "quantity": 1,
+     "bundleId": "bnd_18"
+    },
+    {
+     "sku": "sku_796",
+     "quantity": 1,
+     "bundleId": "bnd_33"
+    }
+   ],
+   "taxBreakdown": {
+    "state": 12,
+    "city": 80
+   },
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_929194",
+   "status": "SHIPPED",
+   "total": 54593,
+   "items": [
+    {
+     "sku": "sku_791",
+     "quantity": 1,
+     "bundleId": "bnd_40"
+    }
+   ],
+   "taxBreakdown": {
+    "state": 301,
+    "city": 11
+   },
+   "deliverySlot": "PM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.3",
+  "response": {
+   "id": "ord_215578",
+   "status": "PAID",
+   "total": 21376,
+   "items": [
+    {
+     "sku": "sku_140",
+     "quantity": 3,
+     "bundleId": "bnd_58"
+    }
+   ],
+   "taxBreakdown": {
+    "state": 138,
+    "city": 12
+   },
+   "deliverySlot": "AM",
+   "giftMessage": "Happy birthday!",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_720339",
+   "status": "DELIVERED",
+   "total": 83042,
+   "items": [],
+   "taxBreakdown": {
+    "state": 61,
+    "city": 89
+   },
+   "deliverySlot": "AM"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_442137",
+   "status": "DELIVERED",
+   "total": 15391,
+   "items": [
+    {
+     "sku": "sku_484",
+     "quantity": 1,
+     "bundleId": "bnd_76"
+    }
+   ],
+   "taxBreakdown": {
+    "state": 209,
+    "city": 144
+   },
+   "deliverySlot": "PM",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "US",
+  "appVersion": "3.4",
+  "response": {
+   "id": "ord_257994",
+   "status": "DELIVERED",
+   "total": 45624,
+   "items": [
+    {
+     "sku": "sku_716",
+     "quantity": 3,
+     "bundleId": "bnd_16"
+    }
+   ],
+   "taxBreakdown": {
+    "state": 287,
+    "city": 143
+   },
+   "deliverySlot": "AM",
+   "refundReason": "SIZE"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_535453",
+   "nickname": "user723",
+   "vatId": "DE166675"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_311450",
+   "nickname": "user630",
+   "vatId": "DE448901"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_69312",
+   "nickname": "user359",
+   "vatId": "DE188457"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_183684",
+   "nickname": null,
+   "vatId": "DE947942"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_185655",
+   "nickname": "user746",
+   "vatId": "DE149621",
+   "referredBy": "usr_547408"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_310259",
+   "nickname": "user930",
+   "vatId": "DE45428"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_362969",
+   "nickname": null,
+   "vatId": "DE739415",
+   "referredBy": "usr_480950"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_938931",
+   "nickname": null,
+   "vatId": "DE125734"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_378021",
+   "nickname": null,
+   "vatId": "DE786576"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_243594",
+   "nickname": "user170",
+   "vatId": "DE357438",
+   "referredBy": "usr_216376"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_747919",
+   "nickname": null,
+   "vatId": "DE921552"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_907481",
+   "nickname": "user233",
+   "vatId": "DE627927"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_509743",
+   "nickname": "user112",
+   "vatId": "DE578599"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_92577",
+   "nickname": "user297",
+   "vatId": "DE139647"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_829798",
+   "nickname": "user667",
+   "vatId": "DE982450"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_93676",
+   "nickname": "user465",
+   "vatId": "DE834747"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_289921",
+   "nickname": "user564",
+   "vatId": "DE710861"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_316439",
+   "nickname": null,
+   "vatId": "DE684632"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_352701",
+   "nickname": "user204",
+   "vatId": "DE39539",
+   "referredBy": "usr_163401"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_712264",
+   "nickname": null,
+   "vatId": "DE589737",
+   "referredBy": "usr_753384"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "DE",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_823054",
+   "nickname": null,
+   "vatId": "DE139062"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_461045",
+   "nickname": "user174",
+   "vatId": "FR925146"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_88802",
+   "nickname": "user757",
+   "vatId": "FR5548"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_742964",
+   "nickname": "user27",
+   "vatId": "FR215222",
+   "referredBy": "usr_217653"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_524889",
+   "nickname": "user547",
+   "vatId": "FR599409"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_519029",
+   "nickname": "user884",
+   "vatId": "FR261077"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_889529",
+   "nickname": null,
+   "vatId": "FR605529",
+   "referredBy": "usr_881486"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_381122",
+   "nickname": null,
+   "vatId": "FR334021"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_601658",
+   "nickname": "user165",
+   "vatId": "FR134105"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_716457",
+   "nickname": "user410",
+   "vatId": "FR937740"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_152022",
+   "nickname": null,
+   "vatId": "FR416985"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_533840",
+   "nickname": "user355",
+   "vatId": "FR539459"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_779405",
+   "nickname": null,
+   "vatId": "FR35711"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_441042",
+   "nickname": null,
+   "vatId": "FR585514"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_208920",
+   "nickname": null,
+   "vatId": "FR749941",
+   "referredBy": "usr_950846"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_79640",
+   "nickname": null,
+   "vatId": "FR133004"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_53062",
+   "nickname": "user90",
+   "vatId": "FR129136",
+   "referredBy": "usr_355438"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_617755",
+   "nickname": "user987",
+   "vatId": "FR257983",
+   "referredBy": "usr_831168"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_81740",
+   "nickname": null,
+   "vatId": "FR602891"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_192297",
+   "nickname": "user498",
+   "vatId": "FR915578"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_599856",
+   "nickname": "user299",
+   "vatId": "FR765494",
+   "referredBy": "usr_26348"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "FR",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_463955",
+   "nickname": "user618",
+   "vatId": "FR442154",
+   "referredBy": "usr_632751"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_49009",
+   "nickname": null,
+   "pointBalance": 3577
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_296727",
+   "nickname": "user789",
+   "pointBalance": 3209
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_666413",
+   "nickname": null,
+   "pointBalance": 1981
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_571474",
+   "nickname": "user410",
+   "pointBalance": 5
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_155172",
+   "nickname": "user560",
+   "pointBalance": 3125
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_236524",
+   "nickname": "user398",
+   "pointBalance": 1253
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_894299",
+   "nickname": null,
+   "pointBalance": 1283,
+   "referredBy": "usr_45269"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_643393",
+   "nickname": null,
+   "pointBalance": 4212,
+   "referredBy": "usr_848113"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_975875",
+   "nickname": null,
+   "pointBalance": 1540
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_97488",
+   "nickname": "user877",
+   "pointBalance": 824,
+   "loyaltyTier": "GOLD"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_723565",
+   "nickname": "user474",
+   "pointBalance": 2712,
+   "loyaltyTier": "SILVER"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_529722",
+   "nickname": null,
+   "pointBalance": 3025,
+   "loyaltyTier": "GOLD"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_236913",
+   "nickname": "user526",
+   "pointBalance": 1401,
+   "loyaltyTier": "GOLD"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_515119",
+   "nickname": "user540",
+   "pointBalance": 672,
+   "loyaltyTier": "SILVER"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_683959",
+   "nickname": "user216",
+   "pointBalance": 3995,
+   "loyaltyTier": "SILVER"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_642545",
+   "nickname": "user757",
+   "pointBalance": 820,
+   "loyaltyTier": "GOLD"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_881747",
+   "nickname": "user111",
+   "pointBalance": 360,
+   "loyaltyTier": "GOLD"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_178341",
+   "nickname": "user314",
+   "pointBalance": 1740,
+   "loyaltyTier": "SILVER"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_607924",
+   "nickname": null,
+   "pointBalance": 2389,
+   "loyaltyTier": "SILVER"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_718019",
+   "nickname": null,
+   "pointBalance": 3939,
+   "loyaltyTier": "GOLD"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "JP",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_242438",
+   "nickname": "user8",
+   "pointBalance": 4240,
+   "loyaltyTier": "SILVER"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_401167",
+   "nickname": null,
+   "pointBalance": 1824
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_422176",
+   "nickname": "user607",
+   "pointBalance": 1477
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_357791",
+   "nickname": "user905",
+   "pointBalance": 3236
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_979365",
+   "nickname": "user270",
+   "pointBalance": 1840
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_264454",
+   "nickname": null,
+   "pointBalance": 3678
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_648187",
+   "nickname": "user798",
+   "pointBalance": 870
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_958300",
+   "nickname": "user681",
+   "pointBalance": 4504,
+   "referredBy": "usr_271266"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_992812",
+   "nickname": "user871",
+   "pointBalance": 1085,
+   "referredBy": "usr_417367"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_997840",
+   "nickname": "user115",
+   "pointBalance": 1005
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_543035",
+   "nickname": null,
+   "pointBalance": 4193
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_88619",
+   "nickname": null,
+   "pointBalance": 992
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_862211",
+   "nickname": null,
+   "pointBalance": 4217
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_40056",
+   "nickname": "user878",
+   "pointBalance": 1712,
+   "referredBy": "usr_658252"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_932250",
+   "nickname": "user986",
+   "pointBalance": 251
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_522058",
+   "nickname": null,
+   "pointBalance": 1204,
+   "referredBy": "usr_697141"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_111151",
+   "nickname": "user659",
+   "pointBalance": 3347,
+   "referredBy": "usr_613927"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_508367",
+   "nickname": "user383",
+   "pointBalance": 226
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_258827",
+   "nickname": "user562",
+   "pointBalance": 3158,
+   "referredBy": "usr_696111"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_232400",
+   "nickname": null,
+   "pointBalance": 524
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_696099",
+   "nickname": null,
+   "pointBalance": 951,
+   "referredBy": "usr_552581"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "KR",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_592205",
+   "nickname": null,
+   "pointBalance": 3026
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_894380",
+   "nickname": null,
+   "referredBy": "usr_484537"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_128634",
+   "nickname": null
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "2.4",
+  "response": {
+   "id": "usr_830989",
+   "nickname": "user31"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_911521",
+   "nickname": null
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_188586",
+   "nickname": null
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "2.5",
+  "response": {
+   "id": "usr_552092",
+   "nickname": null
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_398466",
+   "nickname": null
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_129333",
+   "nickname": null,
+   "referredBy": "usr_354449"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.0",
+  "response": {
+   "id": "usr_6907",
+   "nickname": null
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_257794",
+   "nickname": "user566"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_704370",
+   "nickname": "user606",
+   "referredBy": "usr_456450"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.1",
+  "response": {
+   "id": "usr_479856",
+   "nickname": "user44"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_420601",
+   "nickname": "user810",
+   "referredBy": "usr_32822"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_976869",
+   "nickname": "user97"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.2",
+  "response": {
+   "id": "usr_948243",
+   "nickname": "user395"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_171741",
+   "nickname": "user864"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_429617",
+   "nickname": null
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.3",
+  "response": {
+   "id": "usr_492341",
+   "nickname": "user155",
+   "referredBy": "usr_893779"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_4389",
+   "nickname": "user537",
+   "referredBy": "usr_780745"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_460991",
+   "nickname": "user873",
+   "referredBy": "usr_893340"
+  }
+ },
+ {
+  "endpoint": "GET /users/me",
+  "country": "US",
+  "appVersion": "3.4",
+  "response": {
+   "id": "usr_455048",
+   "nickname": "user842"
+  }
+ }
+]

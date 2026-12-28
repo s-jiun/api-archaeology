@@ -1,0 +1,20 @@
+{
+  "name": "api-archaeology-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/cli.ts samples/before.json samples/openapi.yaml",
+    "demo:after": "node src/cli.ts samples/after.json samples/openapi.yaml",
+    "samples": "node src/make-samples.ts",
+    "test": "node --test test/*.test.ts",
+    "bench": "node test/bench.ts"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
+}

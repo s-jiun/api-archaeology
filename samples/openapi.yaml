@@ -1,0 +1,81 @@
+openapi: 3.0.3
+info:
+  title: Made-up shop API
+  description: Contains deliberate mistakes for the demo.
+  version: "3.4"
+paths:
+  /orders/{orderId}:
+    get:
+      responses:
+        "200":
+          description: One order
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Order"
+  /users/me:
+    get:
+      responses:
+        "200":
+          description: The signed-in user
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/User"
+components:
+  schemas:
+    Order:
+      type: object
+      required: [id, status, total, items, couponId]
+      properties:
+        id: { type: string }
+        status: { type: string }
+        total: { type: string }
+        items:
+          type: array
+          items:
+            $ref: "#/components/schemas/Item"
+        couponId:
+          type: string
+          nullable: true
+        taxBreakdown:
+          type: object
+          description: Returned only when country is US.
+          properties:
+            state: { type: integer }
+            city: { type: integer }
+        deliverySlot:
+          type: string
+          description: App version 3.0 or later.
+        legacyStatus:
+          type: integer
+          description: Before app version 3.0.
+        customsNumber:
+          type: string
+          description: KR only, app versions 2.5 to 3.2.
+        giftMessage: { type: string }
+        refundReason: { type: string }
+        trackingNumber: { type: string }
+    Item:
+      type: object
+      required: [sku, quantity]
+      properties:
+        sku: { type: string }
+        quantity: { type: integer }
+        bundleId:
+          type: string
+          description: KR and US, from app version 3.3.
+    User:
+      type: object
+      required: [id]
+      properties:
+        id: { type: string }
+        nickname: { type: string }
+        pointBalance:
+          type: integer
+          description: JP and KR only.
+        vatId:
+          type: string
+          description: DE and FR only.
+        loyaltyTier: { type: string }
+        referredBy: { type: string }

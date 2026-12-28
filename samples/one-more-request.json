@@ -1,0 +1,23 @@
+[
+ {
+  "endpoint": "GET /orders/{id}",
+  "country": "KR",
+  "appVersion": "3.1",
+  "response": {
+   "id": "ord_528142",
+   "status": "SHIPPED",
+   "total": 89518,
+   "items": [
+    {
+     "sku": "sku_363",
+     "quantity": 3
+    }
+   ],
+   "deliverySlot": "AM",
+   "customsNumber": "P579597",
+   "invoiceUrl": "https://shop.example/invoices/18551",
+   "giftMessage": "Happy birthday!",
+   "refundReason": "SIZE"
+  }
+ }
+]
