@@ -7,7 +7,7 @@ countries and app versions. When the samples cannot settle a rule, it names the
 next request to send. It also compares the samples with your OpenAPI file and
 points to the line that is wrong and the responses that show it.
 
-Status: the engine works. The web app is not built yet.
+Status: the engine and a static web app (`web/`) work.
 
 ## Run
 
@@ -19,9 +19,11 @@ Needs Node 22.18 or later.
     npm run demo:after   # same data plus that one request: "confirmed"
     npm test
     npm run bench
+    npm run dev          # web app
+    npm run build        # web app into dist/
 
-The engine (`src/index.ts`) uses no Node APIs, so it can run in the browser and
-samples do not have to leave the user's machine. Its one dependency is `yaml`.
+The engine (`src/index.ts`) uses no Node APIs, so the web app runs it in the
+browser and samples do not leave the user's machine. Its one dependency is `yaml`.
 
 ## Input
 
