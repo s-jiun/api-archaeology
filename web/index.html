@@ -1,47 +1,49 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>API Archaeology</title>
-<meta name="description" content="API 응답 샘플에서 국가·앱 버전별 필드 규칙을 찾고 OpenAPI 문서와 비교합니다.">
+<meta name="description" content="Your API docs are mostly right. We find the part that isn't, and prove it.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 3'%3E%3Cpath fill='%2300463c' d='M0 0h3v3H0z'/%3E%3Cpath fill='%23e6f5c8' d='M1 1h2v1H1z'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 <header class="band">
-  <h1>API Archaeology</h1>
-  <p>응답 샘플에서 특정 국가·앱 버전에만 나오는 필드를 찾고, OpenAPI 문서와 다른 곳을 알려줍니다. 분석은 이 브라우저 안에서만 하며 샘플을 서버로 보내지 않습니다.</p>
-  <div class="inputs">
-    <label class="file">응답 샘플 (JSON)<input type="file" id="samples-file" accept=".json,application/json"></label>
-    <label class="file">OpenAPI 3.x (YAML·JSON, 선택)<input type="file" id="spec-file" accept=".yaml,.yml,.json"></label>
-    <button id="demo" type="button">예시 데이터 불러오기</button>
+  <div class="top">
+    <h1 data-t="title">API Archaeology</h1>
+    <button id="lang" type="button" lang="ko">한국어</button>
   </div>
+  <p class="tagline" data-t="tagline">Your API docs are mostly right. We find the part that isn't, and prove it.</p>
+  <div class="inputs">
+    <div><span data-t="samplesLabel">Response samples (JSON)</span>
+      <input type="file" id="samples-file" accept=".json,application/json"><label class="button" for="samples-file" data-t="chooseSamples">Choose samples</label></div>
+    <div><span data-t="specLabel">OpenAPI 3.x (YAML or JSON, optional)</span>
+      <input type="file" id="spec-file" accept=".yaml,.yml,.json"><label class="button" for="spec-file" data-t="chooseSpec">Choose OpenAPI file</label></div>
+    <button id="demo" type="button" data-t="loadDemo">Load example data</button>
+  </div>
+  <p data-t="privacy">Files are analysed in this browser and never uploaded.</p>
   <details>
-    <summary>샘플 파일 형식</summary>
+    <summary data-t="format">Sample file format</summary>
     <pre>[{ "endpoint": "GET /orders/{id}", "country": "KR", "appVersion": "3.2", "response": { } }]</pre>
   </details>
   <p id="source" role="status"></p>
   <pre id="error" role="alert" hidden></pre>
 </header>
-<main id="results">
+<main>
   <section class="band">
-    <h2>필드 규칙</h2>
+    <h2 data-t="fields">Field rules</h2>
     <div class="split">
       <div id="fields"></div>
-      <div id="detail" aria-live="polite"></div>
+      <div id="detail"></div>
     </div>
   </section>
   <section class="band tint">
-    <h2>다음에 확인할 요청</h2>
-    <div id="probes"></div>
-  </section>
-  <section class="band">
-    <h2>문서와 다른 곳</h2>
+    <h2 data-t="findings">Where the docs are wrong</h2>
     <div id="findings"></div>
   </section>
 </main>
-<noscript>이 페이지를 쓰려면 JavaScript를 켜야 합니다.</noscript>
+<noscript>This page needs JavaScript.</noscript>
 <script type="module" src="./main.ts"></script>
 </body>
 </html>
